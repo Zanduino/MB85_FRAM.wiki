@@ -31,4 +31,5 @@ Up to 8 devices can be put on an I2C and the library allows several memories to 
 </table>
 
 ## Hardware Layout
+Below is a sample hardware layout using 2 [Adafruit breakout](https://www.adafruit.com/product/1895) boards with consecutive I2C addresses
 <img src="https://github.com/SV-Zanshin/MB85_FRAM/blob/master/Images/MB85_FRAM_bb.png" width="100%"/>
