@@ -30,4 +30,5 @@ Up to 8 devices can be put on an I2C and the library allows several memories to 
   </tr>
 </table>
 
-See the [Wiki pages](https://github.com/SV-Zanshin/MB85_FRAM/wiki) for details of the class and the variables / functions accessible in it.
+## Hardware Layout
+<img src="https://github.com/SV-Zanshin/MB85_FRAM/blob/master/Images/MB85_FRAM_bb.png" width="100%"/>
