@@ -7,7 +7,5 @@
 [put()](https://github.com/SV-Zanshin/MB85_FRAM/wiki/write())  
 [totalBytes()](https://github.com/SV-Zanshin/MB85_FRAM/wiki/totalBytes())  
 [memSize()](https://github.com/SV-Zanshin/MB85_FRAM/wiki/memSize())  
-## Public Variables
-[SRAMBytes](https://github.com/SV-Zanshin/MB85_FRAM/wiki/SRAMBytes)  
 ## Example Program
-[sram_read_write_test](https://github.com/SV-Zanshin/MB85_FRAM/wiki/ReadWrite.ino)   
+[ReadWrite.ino](https://github.com/SV-Zanshin/MB85_FRAM/wiki/ReadWrite.ino)   
