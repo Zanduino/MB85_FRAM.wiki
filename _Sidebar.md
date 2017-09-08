@@ -8,5 +8,6 @@
 [write()](https://github.com/SV-Zanshin/MB85_FRAM/wiki/write())  
 [totalBytes()](https://github.com/SV-Zanshin/MB85_FRAM/wiki/totalBytes())  
 [memSize()](https://github.com/SV-Zanshin/MB85_FRAM/wiki/memSize())  
+[fillMemory()](https://github.com/SV-Zanshin/MB85_FRAM/wiki/fillMemory())  
 ## Example Program
 [ReadWrite.ino](https://github.com/SV-Zanshin/MB85_FRAM/wiki/ReadWrite.ino)   
