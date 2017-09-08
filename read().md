@@ -1,5 +1,5 @@
 ## read(address,data)
-The [begin()](https://github.com/SV-Zanshin/MB85_FRAM/wiki/begin()) function searches for all available I2C MB85nnn memories and combines them to form one large contiguous memory. The _address_ parameter therefore can be up to an unsigned 32 bit number. The _data_ parameter can be any data type.  The Arduino [wire](https://www.arduino.cc/en/Reference/Wire) library limits the I2C buffer size to 32 bytes, which imposes a limit on the size of an object sent to this function. If a read goes past the end of memory it starts again at address 0. The optional return value is the number of bytes read.
+The [begin()](https://github.com/SV-Zanshin/MB85_FRAM/wiki/begin()) function searches for all available I2C MB85nnn memories and combines them to form one large contiguous memory. The _address_ parameter therefore can be up to an unsigned 32 bit number. The _data_ parameter can be any data type.  The Arduino [wire](https://www.arduino.cc/en/Reference/Wire) library limits the I2C buffer size to 32 bytes, but this library allows for any size variables to be read. If a read goes past the end of memory it starts again at address 0. The optional return value is the number of bytes read.
 
 ***
 
