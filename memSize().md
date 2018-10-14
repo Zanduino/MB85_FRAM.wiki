@@ -11,7 +11,7 @@ This function will return the total number of bytes available on the _memory_num
     Serial.print("Found ");
     Serial.print(chips_detected);
     Serial.println(" MB85nnn memory chips");
-    for(uint8_t i=0;i<chips_detected;i+) {
+    for(uint8_t i=0;i<chips_detected;i++) {
       Serial.print("Memory ");
       Serial.print(i);
       Serial.print(" has ");
